@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <h1>Formulaire de contact</h1>
+    <Section class ="section-champs">
+        <form id="formulaire">
+            <div id="formulaire-container">
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
+                    <div class="champ hide">
+                        <label for="nom">Nom :</label>
+                        <input type="text" id="nom" name="nom" required placeholder="Entrez votre nom" pattern=".{2,}">
+                    </div>
+                    <div class="champ hide">
+                        <label for="prenom">Prénom :</label>
+                        <input type="text" id="prenom" name="prenom" required placeholder="Entrez votre prénom" pattern=".{2,}">
+                    </div>
+                    <div class="champ hide">
+                        <label for="email">Email :</label>
+                        <input type="email" id="email" name="email" required placeholder="Entrez votre email"pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$">   
+                    </div>
+                    <div class="champ hide">
+                        <label for="telephone">Téléphone :</label>
+                        <input type="tel" id="telephone" name="telephone" required placeholder="Entrez votre numéro de téléphone" pattern="[0-9]{10}">
+                    </div>
+                    <div class="champ hide">
+                        <label for="date_naissance">Date de naissance :</label>
+                        <input type="date" id="date_naissance" name="date_naissance" required placeholder="Entrez votre date de naissance">
+                    </div>
+                    <div class="champ hide">
+                        <button type="submit">Envoyer</button>
+                    </div>
+                </fieldset>
+            </div>
+        </form>
+    </Section>
+    <script type="module" src="./scripts/evenement.js"></script>
+</body>
+</html>

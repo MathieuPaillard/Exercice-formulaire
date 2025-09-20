@@ -1,0 +1,133 @@
+html {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+h1 {
+    background: #35424a;
+    color: hsl(236, 18%, 83%);
+    padding: 10px 0;
+    text-align: center;
+}
+
+#formulaire-container {
+    width: 50%;
+    margin: 20px auto;
+    background: #bdb9b9;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+fieldset {
+    border: 1px solid #cccccc;
+    padding: 10px;
+}
+
+legend {
+    font-weight: bold;
+    padding: 0 10px;
+    color: #333333;
+    background: #e2e2e2;
+    border-radius: 4px;
+    transition-duration: 0.5s;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+}
+
+button {
+    background: #35424a;
+    color: #ffffff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition-duration: 0.5s;
+}
+
+button:hover {
+    background: #45a049;
+    transition-duration: 0.5s;
+}
+
+legend:hover {
+    background: #45a049;
+    color: #ffffff;
+    transition-duration: .5s;
+}
+
+input:hover {
+    border: 1px solid #45a049;
+    background: #8a99f9;
+    transition-duration: .5s;
+}
+
+input {
+    border: 1px solid #ffffff;
+    background: #f3a4a4;
+    transition-duration: 1s;
+    color: black;
+}
+
+input:valid {
+    /* styles quand le champ est rempli et valide */
+    border-color: #45a049;
+    background: #007800;
+    color: #ffffff;
+    transition-duration: 2s;
+}
+
+label:hover {
+    color: #45a049;
+    transition-duration: .5s;
+}
+/*
+.hide {
+    opacity: 0;
+    max-height: 0;
+    overflow: hidden;
+    pointer-events: none;
+    transition: opacity 0.5s, max-height 0.5s;
+}
+
+.show {
+    opacity: 1;
+    max-height: 200px; /* Ajuste selon la taille max attendue */ /*
+    overflow: hidden;
+    pointer-events: auto;
+    transition: opacity 0.5s, max-height 0.5s;
+    width: 100% ;
+}
+
+.champ {
+    display: block;
+    transition: opacity 0.5s, max-height 0.5s;
+}
+
+div.section-champs:hover .champ {
+    display: block;
+    transition: opacity 0.5s, max-height 0.5s;
+}
+*/
